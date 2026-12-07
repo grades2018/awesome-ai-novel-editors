@@ -49,6 +49,7 @@ Analytical tools that read the whole manuscript for plot, pacing, and character,
 - ⭐ [Marlowe (Authors.ai)](https://authors.ai/marlowe/) - Analytical AI for fiction: developmental feedback on plot, character, pacing, and theme vs genre comps (analysis, not generation).
 - ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Reader/editor screen for line-level review while Manuscript Rewrite handles larger structural and voice passes.
 - [Claude](https://www.anthropic.com/claude) - Long-context AI assistant strong at chapter- and manuscript-level critique when prompted carefully.
+- [Chapter Length Balance Checker](https://grades2018.github.io/chapter-length-balance-checker/) - Free browser tool (by this list's curator) that counts words per chapter, charts them, and flags chapters far above or below the median length. Nothing is uploaded.
 
 ## Fiction Benchmarking
 
