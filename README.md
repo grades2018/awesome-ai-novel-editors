@@ -47,7 +47,7 @@ Report-driven and grammar tools for sentence craft, repetition, and clarity.
 Analytical tools that read the whole manuscript for plot, pacing, and character, usually without rewriting your words.
 
 - ⭐ [Marlowe (Authors.ai)](https://authors.ai/marlowe/) - Analytical AI for fiction: developmental feedback on plot, character, pacing, and theme vs genre comps (analysis, not generation).
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Reader/editor screen for line-level review while Manuscript Rewrite handles larger structural and voice passes.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Reader/editor screen for line-level review while Manuscript Rewrite handles larger structural and voice passes.
 - [Claude](https://www.anthropic.com/claude) - Long-context AI assistant strong at chapter- and manuscript-level critique when prompted carefully.
 - [Chapter Length Balance Checker](https://grades2018.github.io/chapter-length-balance-checker/) - Free browser tool (by this list's curator) that counts words per chapter, charts them, and flags chapters far above or below the median length. Nothing is uploaded.
 
@@ -55,8 +55,8 @@ Analytical tools that read the whole manuscript for plot, pacing, and character,
 
 Tools that compare your manuscript patterns to published fiction in your genre.
 
-- ⭐ [AutoCrit](https://www.autocrit.com/) - Genre-aware benchmarking of pacing, word choice, and other patterns against published fiction.
-- [Marlowe (Authors.ai)](https://authors.ai/marlowe/) - Genre-aware manuscript analysis comparing structure and comps for fiction authors.
+- ⭐ [AutoCrit](https://www.autocrit.com/story-analyzer-plus/) - Genre-aware benchmarking of pacing, word choice, and other patterns against published fiction.
+- [Marlowe (Authors.ai)](https://authors.ai/) - Genre-aware manuscript analysis comparing structure and comps for fiction authors.
 
 ## Story Structure Editors
 
@@ -70,7 +70,7 @@ Structural editing aids for scenes, story beats, and narrative logic.
 
 Get a clean file out after the edit pass, EPUB, Word, Markdown, or print interiors.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Formatting and line edits via the reader/editor, with export to EPUB, Word, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Formatting and line edits via the reader/editor, with export to EPUB, Word, and Markdown.
 - [Atticus](https://www.atticus.io/) - Cross-platform book formatter for ebook and print interiors after the edit is locked.
 - [Vellum](https://vellum.pub/) - Mac book formatting software popular once the manuscript is editorially complete.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio plus access to professional editors.
