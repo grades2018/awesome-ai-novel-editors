@@ -24,6 +24,7 @@ Tools that rewrite, expand, or voice-shift novel prose while you stay in control
 - ⭐ [Sudowrite](https://www.sudowrite.com/) - AI fiction suite with rewrite, expand, and describe tools popular with novelists during revision.
 - [NovelCrafter](https://www.novelcrafter.com/) - Novel workspace with AI assist grounded in your Codex for context-aware scene and chapter edits.
 - [Lex](https://lex.page/) - Distraction-free AI writing editor useful for scene rewrites and revision passes.
+- [Maliang Writer](https://maliangwriter.com/en/) - Author-led AI novel workspace with chapter-level continuity archives, three-level outlines, style-consistent prose revision, and paragraph-by-paragraph keep-or-revert editing.
 - [ShortlyAI](https://www.shortlyai.com/) - Long-form AI writing assistant for continuing and tightening prose.
 - [EditGPT](https://editgpt.app/) - AI document editor for tracked suggestions and rewrite passes on manuscripts.
 - [Wordtune](https://www.wordtune.com/) - AI rewriting assistant for sentence-level clarity and tone variants.
