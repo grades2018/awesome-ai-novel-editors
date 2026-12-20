@@ -83,6 +83,7 @@ General-purpose models novelists use for chapter notes, sensitivity passes, and 
 - [ChatGPT](https://openai.com/chatgpt/overview) - General AI chatbot for revision notes, dialogue variants, and blurb polish.
 - [Google Gemini](https://gemini.google.com/) - Multimodal assistant for research checks and drafting support during edits.
 - [LivingWriter](https://www.livingwriter.com/) - Manuscript editor with AI helpers useful alongside a dedicated critique tool.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Related Lists
 
