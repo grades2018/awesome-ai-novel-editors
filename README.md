@@ -84,6 +84,7 @@ General-purpose models novelists use for chapter notes, sensitivity passes, and 
 - [ChatGPT](https://openai.com/chatgpt/overview) - General AI chatbot for revision notes, dialogue variants, and blurb polish.
 - [Google Gemini](https://gemini.google.com/) - Multimodal assistant for research checks and drafting support during edits.
 - [LivingWriter](https://www.livingwriter.com/) - Manuscript editor with AI helpers useful alongside a dedicated critique tool.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio, API with tools+reasoning.
 
 ## Related Lists
 
